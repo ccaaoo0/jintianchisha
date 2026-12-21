@@ -1,0 +1,22 @@
+# 本地运行产物
+data/polls.json
+data/*.tmp
+server.log
+*.log
+
+# 临时测试 / 截图 profile
+tests/_*/
+tests/_e2e_out/
+tests/_e2e_profile/
+tests/_capture_profile/
+tests/_share_profile/
+tests/_static_profile/
+tests/_edge_profile_*/
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

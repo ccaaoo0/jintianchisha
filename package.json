@@ -1,0 +1,26 @@
+{
+  "name": "jintianchisha-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "今天吃啥 · 一个真正可以用的三选一饭点网页（含饭局投票）",
+  "homepage": "https://ccaaoo0.github.io/jintianchisha/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ccaaoo0/jintianchisha.git"
+  },
+  "keywords": ["food", "decision", "web-app", "github-pages", "vanilla-js"],
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "build:pages": "node scripts/build-pages.mjs",
+    "test:recommender": "node tests/recommender.test.cjs",
+    "test:api": "node tests/api.test.cjs",
+    "test:e2e": "node tests/e2e.mjs",
+    "test:share": "node tests/share.test.mjs",
+    "test:static": "node tests/static.test.mjs",
+    "screenshots": "node tests/capture.mjs"
+  }
+}
